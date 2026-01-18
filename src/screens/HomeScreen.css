@@ -1,0 +1,4 @@
+.homeScreen {
+    background-color: #000; /* Pure black, not dark gray */
+    min-height: 100vh;
+}

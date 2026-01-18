@@ -1,0 +1,79 @@
+.banner {
+  position: relative;
+  height: 80vh; /* Taller banner to match design */
+  color: white;
+  object-fit: contain;
+}
+
+.banner__contents {
+  margin-left: 50px;
+  padding-top: 25vh; /* Center vertically */
+  height: 190px;
+  max-width: 600px; /* Constrain width so text doesn't hit the face actors */
+}
+
+.banner__title {
+  font-size: 4rem;
+  font-weight: 800;
+  padding-bottom: 0.5rem;
+  line-height: 1.1;
+}
+
+/* Metadata Styling */
+.banner__meta {
+    display: flex;
+    align-items: center;
+    color: #a3a3a3;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+.banner__metaDivider { margin: 0 10px; color: #555; }
+
+.banner__description {
+  width: 100%;
+  line-height: 1.5;
+  font-size: 1.1rem;
+  color: #ccc;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+/* Button Styling */
+.banner__buttons { display: flex; gap: 20px; }
+
+.banner__button {
+  cursor: pointer;
+  outline: none;
+  border: none;
+  font-weight: 700;
+  border-radius: 5px;
+  padding: 1rem 2.5rem;
+  font-size: 1.1rem;
+  transition: all 0.2s;
+}
+
+/* The Glowing Red Button */
+.banner__button--play {
+  background-color: #E50914;
+  color: white;
+  /* That specific red glow from your screenshot */
+  box-shadow: 0px 4px 25px rgba(229, 9, 20, 0.6); 
+}
+.banner__button--play:hover {
+  background-color: #bd060f;
+  box-shadow: 0px 6px 30px rgba(229, 9, 20, 0.8);
+  transform: translateY(-2px);
+}
+
+/* The Glassy Secondary Button */
+.banner__button--list {
+  background-color: rgba(109, 109, 110, 0.4); /* Glassy dark */
+  color: white;
+  border: 1px solid rgba(255,255,255,0.2);
+  backdrop-filter: blur(5px);
+}
+.banner__button--list:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
